@@ -2,7 +2,7 @@
 
 See Webmoney Wiki please.
 
-### Keeper Standard:
+### Keeper WinPro (Classic):
 
 Eng: http://wiki.wmtransfer.com/projects/webmoney/wiki/Key_file
 
